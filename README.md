@@ -20,7 +20,6 @@ I build high-performance backend systems and AI-powered automation tools. Curren
 | Project | What it does | Stack |
 |---|---|---|
 | [intraday_trading_ai](https://github.com/DivyaNamburG/intraday_trading_ai) | ML-powered stock trading engine with sentiment analysis | Python, XGBoost, Airflow, Docker |
-| [LinkedInAuto](https://github.com/DivyaNamburG/LinkedInAuto) | End-to-end job application automation pipeline | Python, Selenium, Transformers |
 | [Rag-Chat](https://github.com/DivyaNamburG/Rag-Chat) | RAG system for natural language Q&A over private documents | Python, LangChain |
 
 ---
